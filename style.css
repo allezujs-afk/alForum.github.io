@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #36393f;
+    color: #dcddde;
+    height: 100vh;
+    display: flex;
+}
+
+.app-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+/* Panel boczny */
+.sidebar {
+    width: 250px;
+    background-color: #2f3136;
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    padding-left: 10px;
+    color: #fff;
+}
+
+#channel-list {
+    list-style: none;
+    flex-grow: 1;
+}
+
+#channel-list li {
+    padding: 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.2s;
+}
+
+#channel-list li:hover {
+    background-color: #393c43;
+}
+
+#channel-list li.active {
+    background-color: #40444b;
+    color: #fff;
+    font-weight: bold;
+}
+
+#create-channel-btn {
+    padding: 10px;
+    background-color: #5865f2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#create-channel-btn:hover {
+    background-color: #4752c4;
+}
+
+/* Obszar czatu */
+.chat-area {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #36393f;
+}
+
+.chat-header {
+    padding: 20px;
+    background-color: #36393f;
+    border-bottom: 1px solid #202225;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.messages-container {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.message {
+    display: flex;
+    flex-direction: column;
+}
+
+.message .meta {
+    font-size: 0.8rem;
+    color: #72767d;
+    margin-bottom: 5px;
+}
+
+.message .meta .author {
+    color: #fff;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.message .content {
+    background-color: #40444b;
+    padding: 10px;
+    border-radius: 8px;
+    width: fit-content;
+    max-width: 80%;
+    word-wrap: break-word;
+}
+
+/* Pasek wpisywania wiadomości */
+.message-form {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    background-color: #36393f;
+}
+
+#message-input {
+    flex-grow: 1;
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #40444b;
+    color: #dcddde;
+    outline: none;
+    font-size: 1rem;
+}
+
+.message-form button {
+    padding: 15px 25px;
+    background-color: #5865f2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.message-form button:hover {
+    background-color: #4752c4;
+}
