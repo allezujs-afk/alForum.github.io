@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Chat Forum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <h2>Kanały</h2>
+            <ul id="channel-list">
+                <li class="active" data-channel="global">🌍 Globalny (Świat)</li>
+                <li data-channel="pl-usa">🇵🇱 Polska - 🇺🇸 USA</li>
+                <li data-channel="private-1">🔒 Prywatny (50k)</li>
+            </ul>
+            <button id="create-channel-btn">+ Nowy kanał</button>
+        </aside>
+
+        <main class="chat-area">
+            <header class="chat-header">
+                <h2 id="current-channel-title">🌍 Globalny (Świat)</h2>
+            </header>
+            
+            <div class="messages-container" id="messages-container">
+                </div>
+            
+            <form class="message-form" id="message-form">
+                <input type="text" id="message-input" placeholder="Napisz wiadomość..." required autocomplete="off">
+                <button type="submit">Wyślij</button>
+            </form>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
